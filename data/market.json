@@ -1,42 +1,37 @@
 {
- "asof": "2026-12-14",
- "generated_at": "2026-12-14T19:56+09:00",
+ "asof": "2026-12-15",
+ "generated_at": "2026-12-15T16:44+09:00",
  "source": "이슈앤픽 글로벌 아침시황 (각 수치의 출처는 해당일 본문 참조)",
  "items": {
   "kospi": {
    "label": "코스피",
-   "value": 5064.32,
-   "chg_pct": -5.36
+   "value": 5131.24,
+   "chg_pct": 1.32
   },
   "kosdaq": {
    "label": "코스닥",
-   "value": 707.88,
-   "chg_pct": -3.53
+   "value": 734.17,
+   "chg_pct": 3.71
   },
   "sp500": {
    "label": "S&P500",
-   "value": 7066.17,
-   "chg_pct": 0.28
+   "value": 6984.58,
+   "chg_pct": -1.15
   },
   "nasdaq": {
    "label": "나스닥",
-   "value": 23587.96,
-   "chg_pct": 1.09
+   "value": 23308.75,
+   "chg_pct": -1.18
   },
   "dow": {
    "label": "다우",
-   "value": 48993.88,
-   "chg_pct": -0.31
-  },
-  "sox": {
-   "label": "필라델피아반도체",
-   "value": 4.24,
-   "chg_pct": 6.62
+   "value": 48499.55,
+   "chg_pct": -1.01
   },
   "wti": {
    "label": "WTI",
-   "value": 77.2,
-   "chg_pct": -5.75
+   "value": 77.93,
+   "chg_pct": 0.95
   }
  }
 }
